@@ -1,0 +1,6 @@
+Q: what is your name?
+A: my name is samra.
+Q: which course is this?
+A: this is a web engineering course.
+Q: is it easy to learn?
+A: no its not, its very hard.
